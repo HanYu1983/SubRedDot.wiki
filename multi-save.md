@@ -1,1 +1,0 @@
-https://github.com/CG-Tespy/FungusSlotBasedSaveSystem_Unity?tab=readme-ov-file
